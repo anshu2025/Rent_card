@@ -1,0 +1,120 @@
+ body {
+      font-family: Arial, sans-serif;
+      background: #f0f4f8;
+      background: linear-gradient(135deg, #80fb14, #f659f3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: linear-gradient(135deg, #cde8b5, #59d4f6);
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      width: 350px;
+    }
+
+    .balance {
+      font-size: 24px;
+      margin: 20px 0;
+      color: #2c3e50;
+    }
+
+    .btn-group button {
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .yes-btn {
+      background-color: #27ae60;
+      color: white;
+    }
+
+    .no-btn {
+      background-color: #e74c3c;
+      color: white;
+    }
+
+    .message {
+      font-size: 18px;
+      color: #34495e;
+      margin-top: 20px;
+    }
+
+    .input-group {
+      margin-top: 20px;
+      text-align: left;
+    }
+
+    .input-group label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    .input-group input {
+      width: 95%;
+      padding: 8px;
+      margin-bottom: 10px;
+      border-radius: 5px;
+      border: 2px solid #16c949;
+    }
+
+    .pay-btn {
+      background-color: #3498db;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    .date-display {
+      font-size: 16px;
+      color: #d21027;
+      margin-bottom: 10px;
+    }
+    h2{
+      color: blue;
+      font-style: italic;
+      text-decoration: underline;
+      
+    }
+
+    @media (max-width: 400px) {
+  .card {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .btn-group button,
+  .pay-btn {
+    width: 100%;
+    margin: 8px 0;
+    font-size: 14px;
+  }
+
+  .input-group input {
+    width: 100%;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  .balance {
+    font-size: 20px;
+  }
+
+  .message {
+    font-size: 16px;
+  }
+}
