@@ -16,7 +16,7 @@
     }
 
     function increaseBalance() {
-      balance += 30;
+      balance += 25;
       saveBalance();
       updateBalanceDisplay();
       document.getElementById("message").textContent = "";
